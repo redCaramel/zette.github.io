@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "kr.ac.ssu.zette",
+    "sha256_cert_fingerprints": [
+      "F1:72:28:23:0D:47:E5:1D:3E:E0:BF:A4:A1:E3:25:64:B2:1F:85:5C:4C:41:0D:4D:11:88:C2:EA:19:2F:39:BE"
+    ]
+  }
+}]
